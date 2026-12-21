@@ -12,3 +12,8 @@ uploads/
 
 *.log
 .DS_Store
+
+# Local AI design skill (120 MB). Restore with: npx skills install
+.claude/skills/
+.agents/
+.taste-skill/

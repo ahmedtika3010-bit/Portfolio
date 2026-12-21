@@ -6,6 +6,9 @@ const SOCIAL_PLATFORMS = [
   'behance', 'dribbble', 'telegram', 'whatsapp', 'website', 'email',
 ];
 
+// DEFAULT_DESIGN lets one deployment start on another design; Settings > Design wins once saved.
+const DESIGNS = ['classic', 'work'];
+
 const SERVICE_ICONS = [
   'code', 'server', 'layout', 'smartphone', 'database', 'cloud',
   'shield', 'zap', 'palette', 'rocket', 'layers', 'terminal',
@@ -139,6 +142,7 @@ const singletons = {
       description: area('SEO description', { max: 300, rows: 3, hint: 'Shown by Google and when the link is shared.' }),
       accentFrom: { type: 'color', label: 'Accent colour — start', default: '#8b7bff' },
       accentTo: { type: 'color', label: 'Accent colour — end', default: '#2fd4bd' },
+      design: { type: 'select', label: 'Design', options: DESIGNS, default: DESIGNS.includes(process.env.DEFAULT_DESIGN) ? process.env.DEFAULT_DESIGN : 'classic', hint: 'Work: project names lead and the page takes its colours from your project images (accent colours are not used).' },
       defaultTheme: { type: 'select', label: 'Default theme', options: ['system', 'dark', 'light'], default: 'dark' },
       footerText: text('Footer text', { max: 120 }),
       showAbout: { type: 'boolean', label: 'Show “About”', default: true },

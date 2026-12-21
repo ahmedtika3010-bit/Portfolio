@@ -6,3 +6,9 @@ uploads
 .env.*
 !.env.example
 *.log
+
+# Local AI tooling (120 MB design skill) - not part of the site.
+.claude
+.agents
+.taste-skill
+skills-lock.json
