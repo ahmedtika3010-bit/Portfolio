@@ -188,6 +188,7 @@ section { padding: calc(var(--gap) / 2) var(--space); }
 .past li p { max-width: 66ch; color: var(--soft); }
 .past li .when { color: color-mix(in srgb, var(--accent-2) 78%, var(--ink)); font-weight: 600; font-variant-numeric: tabular-nums; }
 .past li .what { margin: 0.15rem 0 0.4rem; color: var(--ink); font-weight: 600; }
+.past li .what ~ p + p { margin-top: 0.8em; }
 
 .prints { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 1.6rem; }
 .prints li { padding: 0.9rem 0.9rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
