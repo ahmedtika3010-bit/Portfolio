@@ -1,3 +1,23 @@
+<div align="center">
+
+<a href="https://ahmed-mohamed-fullstack.vercel.app"><img src="docs/portfolio.webp" width="100%" alt="A walk through Ahmed Mohamed's portfolio: a 3D hall with a lit screen for each project"></a>
+
+### Most portfolios are a page. Mine is a hall you walk through.
+
+Scroll, and you walk past real work: a factory production system, an Android gym app, two bilingual online stores.<br>
+The 3D is 428 lines of WebGL2, with no 3D library.
+
+### أغلب البورتفوليوهات صفحة. بتاعي قاعة بتتمشى جواها.
+
+انزل بالـ scroll وهتعدّي على شغل حقيقي: نظام إنتاج لمصنع، أبلكيشن جيم للأندرويد، ومتجرين أونلاين بالعربي والإنجليزي.<br>
+الـ 3D كله 428 سطر WebGL2، من غير أي مكتبة 3D.
+
+**[Walk through it · ادخل واتمشى](https://ahmed-mohamed-fullstack.vercel.app)** &nbsp;|&nbsp; [Video with sound · الفيديو بالصوت](docs/portfolio.mp4)
+
+</div>
+
+---
+
 # Portfolio + Admin Dashboard
 
 موقع بورتفوليو لـ Full Stack Developer، ومعاه لوحة تحكم (`/admin`) تضيف وتعدّل منها أي حاجة من غير ما تلمس الكود.

@@ -12,3 +12,6 @@ uploads
 .agents
 .taste-skill
 skills-lock.json
+
+# README media, not part of the site.
+docs
