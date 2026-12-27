@@ -12,7 +12,7 @@ The 3D is 428 lines of WebGL2, with no 3D library.
 انزل بالـ scroll وهتعدّي على شغل حقيقي: نظام إنتاج لمصنع، أبلكيشن جيم للأندرويد، ومتجرين أونلاين بالعربي والإنجليزي.<br>
 الـ 3D كله 428 سطر WebGL2، من غير أي مكتبة 3D.
 
-**[Walk through it · ادخل واتمشى](https://ahmed-mohamed-fullstack.vercel.app)** &nbsp;|&nbsp; [Video with sound · الفيديو بالصوت](docs/portfolio.mp4)
+**[Walk through it · ادخل واتمشى](https://ahmed-mohamed-fullstack.vercel.app)** &nbsp;|&nbsp; [Download the video with sound, 9 MB · حمّل الفيديو بالصوت](docs/portfolio.mp4?raw=true)
 
 </div>
 
