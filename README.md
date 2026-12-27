@@ -40,6 +40,13 @@ password: xxxxxxxxxxxx   (generated - shown only once, save it!)
 | **Messages** | رسائل فورم "Contact" — مع Reply بالإيميل، وعلامة مقروء/غير مقروء |
 | **Settings** | ألوان الموقع (Gradient) بمعاينة فورية، الثيم الافتراضي، الـ SEO، إظهار/إخفاء أي قسم، وتغيير الباسورد |
 
+لتغيير **شكل الموقع**: Settings ← Design، وفيه 3 تصميمات بنفس المحتوى:
+
+- **classic** و **work**
+- **cinema**: قاعة عرض 3D، الزائر بيمشي فيها بالـ scroll وسط المشاريع الـ Featured (أول 6). دايمًا dark، وإضاءتها من ألوان الـ Accent.
+
+تقدر تجرّب أي تصميم من غير ما تغيّر الموقع للزوار: افتح `/?design=cinema`.
+
 لتغيير **ألوان الموقع**: Settings ← Accent colour (start / end). الموقع كله واللوحة بيتلوّنوا بنفسهم.
 
 ## هيكل المشروع

@@ -7,14 +7,15 @@ const fs = require('fs');
 const path = require('path');
 const store = require('./store');
 
-// One template per design (Settings > Design). Paths are spelled out so Vercel bundles both files.
+// One template per design (Settings > Design). Paths are spelled out so Vercel bundles every file.
 const loaders = {
   classic: () => fs.readFileSync(path.join(__dirname, '..', 'views', 'index.html'), 'utf8'),
   work: () => fs.readFileSync(path.join(__dirname, '..', 'views', 'work.html'), 'utf8'),
+  cinema: () => fs.readFileSync(path.join(__dirname, '..', 'views', 'cinema.html'), 'utf8'),
 };
 // Read once in production, on every request while developing so edits show without a restart.
 const live = !(process.env.NODE_ENV === 'production' || process.env.VERCEL);
-const cached = live ? null : { classic: loaders.classic(), work: loaders.work() };
+const cached = live ? null : Object.fromEntries(Object.entries(loaders).map(([name, read]) => [name, read()]));
 const templateFor = (design) => {
   const name = Object.hasOwn(loaders, design) ? design : 'classic';
   return cached ? cached[name] : loaders[name]();
@@ -79,7 +80,9 @@ async function renderIndex(req) {
 
   const vars = `:root{--accent:${settings.accentFrom};--accent-2:${settings.accentTo};--on-accent:${inkFor(settings.accentFrom, settings.accentTo)}}`;
 
-  return templateFor(settings.design)
+  // /?design=cinema shows another design without switching the site to it.
+  const preview = req.query.design;
+  return templateFor(Object.hasOwn(loaders, preview) ? preview : settings.design)
     .replace('{{TITLE}}', esc(settings.siteTitle))
     .replace('{{DEFAULT_THEME}}', esc(settings.defaultTheme))
     .replace('<!--META-->', () => meta)
